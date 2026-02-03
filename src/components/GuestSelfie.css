@@ -1,0 +1,49 @@
+.portal-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.guest-card {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  max-width: 450px;
+  width: 100%;
+}
+
+.card-header {
+  background: #1e293b; /* Dark background like your mockup */
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.user-icon { font-size: 40px; margin-bottom: 10px; }
+
+.card-body { padding: 40px; text-align: center; }
+
+.btn-take-selfie {
+  background: #2563eb; /* Blue button from mockup */
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.webcam-frame {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.camera-btns { display: flex; gap: 10px; justify-content: center; }
+
+.btn-snap { background: #10b981; color: white; border: none; padding: 10px 20px; border-radius: 8px; }
+.btn-close { background: #ef4444; color: white; border: none; padding: 10px 20px; border-radius: 8px; }
